@@ -30,9 +30,9 @@ The future outlook section provides insights into potential scenarios and projec
 1. "Global Country Information Dataset 2023": [Link to Dataset](https://www.kaggle.com/datasets/nelgiriyewithana/countries-of-the-world-2023)
 2. "Annual change in GDP and CO₂ emissions, World":
 Source: World Bank and OECD, Our World in Data based on the Global Carbon Project
-https://ourworldindata.org/grapher/co2-gdp-growth?facet=none
-https://datacatalog.worldbank.org/search/dataset/0037712/World-Development-Indicators
-Global Carbon Project: (https://www.globalcarbonproject.org/)
+[Link to Dataset](https://ourworldindata.org/grapher/co2-gdp-growth?facet=none)
+[World Development Indicators](https://datacatalog.worldbank.org/search/dataset/0037712/World-Development-Indicators)
+[Global Carbon Project](https://www.globalcarbonproject.org/)
 [DOI: 10.5194/essd-14-4811-2022](https://doi.org/10.5194/essd-14-4811-2022)
 
 
