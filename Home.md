@@ -1,7 +1,5 @@
 Welcome to the Trends_on_GDP_and_Co2_Emissions wiki!
 
-Certainly! Here's a sample structure for a wiki page on the topic of "Trends on GDP and CO2 Emissions":
-
 ## Trends on GDP and CO2 Emissions
 
 ### Introduction
